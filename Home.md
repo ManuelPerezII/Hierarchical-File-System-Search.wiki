@@ -1,10 +1,7 @@
 # Welcome to the Hierarchical File System Search wiki!
 
 ****Overview:****
-
-***
-
-This is a Asp.net page that allows entry search in a Hierarchical File System.
+This is a Asp.net page that allows file search in a Hierarchical File Tree System.
 ![](https://lh3.googleusercontent.com/m6bBoAq_n2Pj2obzUMjcbV3_Ls_E6CmJzQi3bqM0Fi9LnoetbVGQoJ9xugPkDc62YA9lhrKwbkyhcpes9vNo3QCdcL8kplPWGx6OzUjs06cSW_sytLKqaRoRxRDq9njFGTJx5VTj1gCdc51GSk_Yl1tzMy5YK5KNnJaJek58WTmCpGLcr8yAnAea11SAI0I8hLrW7pNgEpYZ6hLB4ldghlITyNEWDr5efP2ocvREWz8hvxncfc1OWtOR7NK3pqFjfr2oE2Fg7WPwFeZ1bCRLegO7qc19MgoEUaXeZgI6SkxDlydTh1c1wtQSU8crBs7D5u-8N73tJteRixV1Q1WKz8IcBO6r8IVZfdOlttWIfLN9a5j0F3w743EIVVQFuzXzUIJzZz0-0f9ReEhGFFUZ-_rtPECuuAcbGQvW2oiE5hcylMCeCTVR_oqskTuy0TXCno7TYZeda6vJjDD8VmtF0YBI68SCYwaxvXkv1UlzaI8u7qG79AfZV5_XUIpXnRaykvfPp50eLFGOhITN5zCerP0mWjUJ7yCa5q5Xi8qWaBxLWp1l8VQEQWpSgKsDEsXIB3CDwlOtWmMdHQkaF6pzmel-SyrsOemNyWhzPn5hhuxKeWrHtEl1lzYD7onhoOUlbgXu7BgZUCzzJseG4wuw-2iOl9tY61maGoUopgRKhDyR1glCFfelaJ5oP2gJFO6IY3Rmnw=w1920-h841-ft)
 
 Here is the database :
